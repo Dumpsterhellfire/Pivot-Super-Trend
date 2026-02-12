@@ -1,0 +1,30 @@
+# Secrets - NEVER commit these
+.env
+*.key
+
+# Bot state
+state.json
+bot_state.json
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Backtest outputs
+backtest_results/
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
